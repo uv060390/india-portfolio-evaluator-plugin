@@ -1,0 +1,7 @@
+{
+  "name": "india-portfolio-evaluator",
+  "version": "0.1.0",
+  "description": "Transferable Indian multi-asset portfolio evaluator. Ingests the user's current holdings, values them on FREE sources (NSE/BSE, AMFI, IBJA, RBI) with OPTIONAL DPAPI-secured Value Research/Trendlyne, and produces a structured portfolio_baseline — allocation, concentration, health, existing exposure, and the <1% per-thesis EXPERIMENTAL BUDGET (rupee cap) the investment-orchestrator uses to size and gate every new thesis. Context provider, not an idea generator; its baseline is not red-teamed.",
+  "author": { "name": "Utkarsh Vaibhav" },
+  "keywords": ["portfolio", "evaluation", "india", "asset-allocation", "position-sizing", "agent"]
+}

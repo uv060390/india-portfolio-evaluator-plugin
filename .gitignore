@@ -1,0 +1,21 @@
+# Never commit secrets or per-user local state.
+# (Real secrets live in the user's home agent-memory, not here — this is defense in depth.)
+secrets/
+*.cred
+*.meta.json
+agent-memory/
+
+# Portfolio holdings are personal — never commit any local data the user drops in here.
+holdings/
+*.holdings.json
+*.holdings.csv
+
+# Python / Playwright
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+node_modules/

@@ -1,0 +1,15 @@
+{
+  "name": "utkarsh-portfolio-evaluator",
+  "owner": { "name": "Utkarsh Vaibhav" },
+  "metadata": {
+    "description": "Marketplace hosting the India portfolio evaluator plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "india-portfolio-evaluator",
+      "source": "./india-portfolio-evaluator",
+      "description": "Evaluates the current Indian multi-asset portfolio and emits a structured portfolio_baseline (allocation, concentration, health, existing exposure) plus the <1% per-thesis experimental budget the orchestrator uses to size and gate new theses. Free valuation backbone + optional DPAPI-secured Value Research/Trendlyne."
+    }
+  ]
+}
